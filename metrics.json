@@ -1,0 +1,26 @@
+{
+  "test_accuracy": 0.65,
+  "val_accuracy": 0.66,
+  "precision_class1": 0.5882,
+  "recall_class1": 0.4878,
+  "f1_class1": 0.5333,
+  "confusion_matrix": [
+    [
+      135,
+      42
+    ],
+    [
+      63,
+      60
+    ]
+  ],
+  "train_samples": 1400,
+  "test_samples": 300,
+  "feature_names": [
+    "tenure_months",
+    "monthly_charges",
+    "total_charges",
+    "num_support_tickets",
+    "contract_type"
+  ]
+}
